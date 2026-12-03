@@ -24,4 +24,5 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-
+I am a Postdoctoral Fellow in the Department of Statistical Sciences at the University of Toronto (2026-), supervised by Ruodu Wang (University of Waterloo) and Christopher Blier-Wong.
+I am also awarded the Canadian Statistical Sciences Institute Distinguished Postdoctoral Fellowship.
