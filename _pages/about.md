@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: DPhil Student @ University of Oxford
+subtitle: Postdoc @ University of Toronto
 
 profile:
   align: right
